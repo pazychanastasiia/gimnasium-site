@@ -1,0 +1,339 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5F6FF;
+    color: #000000;
+}
+
+/* Шапка сайту */
+
+.site-header {
+    background-color: #959BEF;
+    height: 190px;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+    gap: 90px;
+}
+
+.logo img {
+    width: 120px;
+    height: auto;
+}
+
+.menu {
+    background-color: #F5F6FF;
+    padding: 30px 60px;
+    display: flex;
+    gap: 90px;
+}
+
+.menu a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.menu a:hover {
+    color: #959BEF;
+}
+
+/* Головна сторінка */
+
+.hero {
+    height: 700px;
+    background-image: url("images/гімназія.jpg");
+    background-size: cover;
+    background-position: center;
+    padding-top: 65px;
+}
+
+.hero-text {
+    background-color: #FEFFA6;
+    width: 85%;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-text h1 {
+    margin: 0;
+    font-size: 34px;
+}
+
+.line {
+    width: 90%;
+    height: 1px;
+    background-color: #000000;
+    margin: 12px auto;
+}
+
+.hero-text p {
+    font-size: 16px;
+    margin: 0;
+}
+
+.advantages-section {
+    padding: 70px 0 100px;
+    background-color: #F5F6FF;
+}
+
+.advantages-box {
+    width: 78%;
+    margin: 0 auto;
+    border: 40px solid #959BEF;
+    padding: 40px 55px;
+    text-align: center;
+}
+
+.advantages-box h2 {
+    font-size: 34px;
+    margin: 0;
+}
+
+.small,
+.small-line {
+    width: 40%;
+}
+
+.advantages-content {
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.advantage-card {
+    width: 280px;
+    border: 1px solid #000000;
+    padding: 10px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.advantage-logo img {
+    width: 120px;
+}
+
+/* Сторінка "Про нас" */
+
+.about-intro {
+    background-color: #FEFFA6;
+    display: flex;
+    align-items: center;
+}
+
+.about-photo {
+    width: 50%;
+    height: 680px;
+    object-fit: cover;
+}
+
+.about-text {
+    background-color: #F5F6FF;
+    width: 430px;
+    padding: 50px 45px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.about-logo {
+    width: 120px;
+    margin: 35px 0;
+}
+
+.achievements-section {
+    background-color: #FEFFA6;
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
+}
+
+.achievements-card {
+    background-color: #F5F6FF;
+    width: 310px;
+    padding: 35px;
+    text-align: center;
+    margin-left: 55px;
+    z-index: 2;
+}
+
+.achievements-card h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.achievements-card p {
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.library-photo {
+    width: 75%;
+    height: 520px;
+    object-fit: cover;
+    margin-left: -80px;
+}
+
+.knowledge-section {
+    background-color: #959BEF;
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
+}
+
+.students-photo {
+    width: 55%;
+    height: 600px;
+    object-fit: cover;
+}
+
+.knowledge-card {
+    background-color: #F5F6FF;
+    width: 360px;
+    padding: 35px;
+    text-align: center;
+    margin-left: -80px;
+}
+
+.knowledge-card h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.knowledge-card p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* Сторінка "Новини" */
+
+.news-section-one {
+    background-color: #FEFFA6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 90px 0;
+}
+
+.news-section-one img {
+    width: 50%;
+    height: 580px;
+    object-fit: cover;
+}
+
+.news-section-two {
+    background-color: #959BEF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 90px 0;
+}
+
+.news-section-two img {
+    width: 50%;
+    height: 580px;
+    object-fit: cover;
+}
+
+.news-card {
+    background-color: #F5F6FF;
+    width: 460px;
+    padding: 45px;
+    text-align: center;
+    z-index: 2;
+}
+
+.news-section-one .news-card {
+    margin-right: -60px;
+}
+
+.news-section-two .news-card {
+    margin-left: 80px;
+}
+
+.news-card h2 {
+    font-size: 30px;
+    margin-top: 0;
+}
+
+.news-card h3 {
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+.news-card p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* Сторінка "Контакти" */
+
+.contacts-section {
+    background-color: #FEFFA6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 90px 0;
+}
+
+.contacts-info {
+    background-color: #F5F6FF;
+    width: 500px;
+    min-height: 620px;
+    padding: 45px 50px;
+    position: relative;
+}
+
+.contact-block {
+    margin-bottom: 48px;
+}
+
+.contact-block h2 {
+    display: inline-block;
+    font-size: 24px;
+    margin: 0 0 15px;
+    border-bottom: 1px solid #000000;
+}
+
+.contact-block p {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.contacts-logo {
+    width: 130px;
+    position: absolute;
+    right: 55px;
+    top: 250px;
+}
+
+.contacts-photo {
+    width: 520px;
+    height: 620px;
+    object-fit: cover;
+}
+
+/* Футер */
+
+footer {
+    text-align: center;
+    padding: 35px 0 25px;
+    background-color: #F5F6FF;
+    font-size: 18px;
+}
+
+.footer-menu a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.footer-menu a:hover {
+    color: #959BEF;
+}
