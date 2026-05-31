@@ -12,15 +12,3 @@ menuLinks.forEach(link => {
         link.style.borderBottom = "2px solid #000000";
     }
 });
-
-// Привітання в консолі
-
-const hour = new Date().getHours();
-
-if (hour < 12) {
-    console.log("Доброго ранку!");
-} else if (hour < 18) {
-    console.log("Добрий день!");
-} else {
-    console.log("Добрий вечір!");
-}
